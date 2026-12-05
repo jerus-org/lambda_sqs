@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (pr [#169])
 - docs: add CLAUDE.md with agent rules
   (pr [#170])
+- chore: add verify-signatures policy
+  (pr [#171])
 
 ## [0.3.7] - 2026-10-25
 
@@ -564,6 +566,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#167]: https://github.com/jerus-org/lambda_sqs/pull/167
 [#169]: https://github.com/jerus-org/lambda_sqs/pull/169
 [#170]: https://github.com/jerus-org/lambda_sqs/pull/170
+[#171]: https://github.com/jerus-org/lambda_sqs/pull/171
 [Unreleased]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.7...HEAD
 [0.3.7]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.5...v0.3.6
