@@ -43,6 +43,9 @@ crates/lambda_sqs/
   file when behaviour changes.
 - There is no `deny.toml`, `rustfmt.toml` or `.cargo/audit.toml`: formatting is
   the default and `cargo audit` runs with no ignores.
+- `pcu.toml` holds the `verify-signatures` policy. It is read from `main`, never
+  from the branch under review. Only GitHub App bot addresses go in its allow
+  list; people are trusted by being collaborators with write access.
 - `PRLOG.md` and `crates/lambda_sqs/CHANGELOG.md` are generated from the
   Conventional Commit titles: do not edit them.
 
@@ -73,7 +76,8 @@ CircleCI, 3-file model (`.circleci/{config.yml,release.yml,update_prlog.yml}`)
 on `jerus-org/circleci-toolkit` (version pinned in those files, bumped by
 Renovate). Release calculates versions before an approval gate, then
 `toolkit/release_crate` and `toolkit/release_prlog`. A pull request runs
-`verify_commit_signatures`, the required and optional builds, the common tests,
-the doc build, idiomatic Rust (fmt and clippy) and the security audit. Two
+`verify_commit_signatures`, which reads `pcu.toml` from `main`, the required and
+optional builds, the common tests, the doc build, idiomatic Rust (fmt and
+clippy) and the security audit. Two
 GitHub Actions workflows also run: a security audit when a `Cargo.toml` or
 `Cargo.lock` changes, and FOSSA licence scanning.
