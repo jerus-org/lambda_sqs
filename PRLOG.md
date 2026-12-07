@@ -16,6 +16,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: add verify-signatures policy
   (pr [#171])
 
+### Fixed
+
+- deps: update rust crate serde_json to v1.0.157 [security](pr [#174])
+
 ## [0.3.7] - 2026-10-25
 
 ### Fixed
@@ -567,6 +571,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#169]: https://github.com/jerus-org/lambda_sqs/pull/169
 [#170]: https://github.com/jerus-org/lambda_sqs/pull/170
 [#171]: https://github.com/jerus-org/lambda_sqs/pull/171
+[#174]: https://github.com/jerus-org/lambda_sqs/pull/174
 [Unreleased]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.7...HEAD
 [0.3.7]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.5...v0.3.6
