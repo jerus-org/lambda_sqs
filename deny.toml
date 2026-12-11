@@ -1,0 +1,38 @@
+[advisories]
+db-path = "~/.cargo/advisory-db"
+db-urls = ["https://github.com/rustsec/advisory-db"]
+# Vulnerabilities are always denied by cargo-deny. unmaintained/unsound are
+# scope selectors ("all" | "workspace" | "transitive" | "none"); "all" checks
+# every crate in the graph and reports them as warnings.
+unmaintained = "all"
+yanked = "warn"
+# Canonical source of truth for advisory ignores. `.cargo/audit.toml` is
+# derived from this list via `jci-audit sync`. Give each entry a written
+# justification.
+ignore = []
+
+[licenses]
+# All licenses are denied unless explicitly allowed. Permissive licenses are
+# allowed globally; weak-copyleft licenses are NOT — scope them to the specific
+# transitive crates that carry them via [[licenses.exceptions]], so a new
+# copyleft dependency fails the check until consciously reviewed.
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "Unicode-3.0",
+]
+
+# Example: admit a weak-copyleft license only for the crate that carries it.
+# [[licenses.exceptions]]
+# name = "some-crate"
+# allow = ["MPL-2.0"]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "allow"
+
+[sources]
+unknown-registry = "warn"
+unknown-git = "warn"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
