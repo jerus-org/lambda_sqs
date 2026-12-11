@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (pr [#170])
 - chore: add verify-signatures policy
   (pr [#171])
+- chore-Update deny.toml(pr #175)
 
 ### Fixed
 
