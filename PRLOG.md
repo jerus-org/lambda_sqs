@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - chore: add verify-signatures policy
   (pr [#171])
 - chore-Update deny.toml(pr #175)
+- chore-fail verify job on external contributors(pr [#178])
 
 ### Fixed
 
@@ -577,6 +578,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#174]: https://github.com/jerus-org/lambda_sqs/pull/174
 [#177]: https://github.com/jerus-org/lambda_sqs/pull/177
 [#176]: https://github.com/jerus-org/lambda_sqs/pull/176
+[#178]: https://github.com/jerus-org/lambda_sqs/pull/178
 [Unreleased]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.7...HEAD
 [0.3.7]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.5...v0.3.6
