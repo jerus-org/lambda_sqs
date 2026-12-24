@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   (pr [#171])
 - chore-Update deny.toml(pr #175)
 - chore-fail verify job on external contributors(pr [#178])
+- ci-Remove actions secuirty check(pr #183)
 
 ### Fixed
 
