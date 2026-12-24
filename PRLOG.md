@@ -23,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - deps: update rust crate serde_json to v1.0.157 [security](pr [#174])
 - deps: lock file maintenance(pr [#177])
 - deps: update rust crate serde_json to 1.0.157(pr [#176])
+- deps: update rust crate tokio to 1.55.0(pr [#182])
 
 ## [0.3.7] - 2026-10-25
 
@@ -579,6 +580,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [#177]: https://github.com/jerus-org/lambda_sqs/pull/177
 [#176]: https://github.com/jerus-org/lambda_sqs/pull/176
 [#178]: https://github.com/jerus-org/lambda_sqs/pull/178
+[#182]: https://github.com/jerus-org/lambda_sqs/pull/182
 [Unreleased]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.7...HEAD
 [0.3.7]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.6...v0.3.7
 [0.3.6]: https://github.com/jerus-org/lambda_sqs/compare/v0.3.5...v0.3.6
